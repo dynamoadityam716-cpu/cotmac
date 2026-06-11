@@ -1,1 +1,2 @@
-# cotmac
+# cotmac 
+hi this is me 
